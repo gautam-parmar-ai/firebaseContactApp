@@ -1,0 +1,12 @@
+@import "tailwindcss";
+:root {
+  --color-gray: #5a5959;
+  --color-red: #d01c28;
+  --color-yellow-200: #ffeaae;
+  --color-purple: #5f00d9;
+  --color-white: #ffffff;
+}
+
+body {
+  background-color: #323334;
+}
